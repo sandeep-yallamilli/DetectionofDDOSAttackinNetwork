@@ -1,0 +1,460 @@
+[
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "messagebox",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "simpledialog",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "filedialog",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "paths",
+        "importPath": "imutils",
+        "description": "imutils",
+        "isExtraImport": true,
+        "detail": "imutils",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "askopenfilename",
+        "importPath": "tkinter.filedialog",
+        "description": "tkinter.filedialog",
+        "isExtraImport": true,
+        "detail": "tkinter.filedialog",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "sklearn",
+        "description": "sklearn",
+        "isExtraImport": true,
+        "detail": "sklearn",
+        "documentation": {}
+    },
+    {
+        "label": "svm",
+        "importPath": "sklearn",
+        "description": "sklearn",
+        "isExtraImport": true,
+        "detail": "sklearn",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "accuracy_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "SelectFromModel",
+        "importPath": "sklearn.feature_selection",
+        "description": "sklearn.feature_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_selection",
+        "documentation": {}
+    },
+    {
+        "label": "SelectKBest",
+        "importPath": "sklearn.feature_selection",
+        "description": "sklearn.feature_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_selection",
+        "documentation": {}
+    },
+    {
+        "label": "chi2",
+        "importPath": "sklearn.feature_selection",
+        "description": "sklearn.feature_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_selection",
+        "documentation": {}
+    },
+    {
+        "label": "Lasso",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "Sequential",
+        "importPath": "keras.models",
+        "description": "keras.models",
+        "isExtraImport": true,
+        "detail": "keras.models",
+        "documentation": {}
+    },
+    {
+        "label": "Dense",
+        "importPath": "keras.layers",
+        "description": "keras.layers",
+        "isExtraImport": true,
+        "detail": "keras.layers",
+        "documentation": {}
+    },
+    {
+        "label": "RandomForestClassifier",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "DecisionTreeClassifier",
+        "importPath": "sklearn.tree",
+        "description": "sklearn.tree",
+        "isExtraImport": true,
+        "detail": "sklearn.tree",
+        "documentation": {}
+    },
+    {
+        "label": "isfloat",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def isfloat(value):\n    try:\n        float(value)\n        return True\n    except ValueError:\n        return False\ndef splitdataset(balance_data):\n    X = balance_data.values[:, 0:38]\n    Y = balance_data.values[:, 38]\n    print(X)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "splitdataset",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def splitdataset(balance_data):\n    X = balance_data.values[:, 0:38]\n    Y = balance_data.values[:, 38]\n    print(X)\n    print(Y)\n    X_train, X_test, y_train, y_test = train_test_split(\n        X, Y, test_size=0.2, random_state=0)\n    return X, Y, X_train, X_test, y_train, y_test\ndef upload():\n    global filename",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "upload",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def upload():\n    global filename\n    text.delete('1.0', END)\n    filename = askopenfilename(initialdir=\"NSL-KDD-Dataset\")\n    pathlabel.config(text=filename)\n    text.insert(END, \"Dataset loaded\\n\\n\")\ndef preprocess():\n    global labels\n    global columns\n    global filename",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def preprocess():\n    global labels\n    global columns\n    global filename\n    text.delete('1.0', END)\n    columns = [\"duration\", \"protocol_type\", \"service\", \"flag\", \"src_bytes\", \"dst_bytes\", \"land\", \"wrong_fragment\",\n               \"urgent\", \"hot\", \"num_failed_logins\", \"logged_in\", \"num_compromised\", \"root_shell\", \"su_attempted\",\n               \"num_root\", \"num_file_creations\", \"num_shells\", \"num_access_files\", \"num_outbound_cmds\", \"is_host_login\",\n               \"is_guest_login\", \"count\", \"srv_count\", \"serror_rate\", \"srv_serror_rate\", \"rerror_rate\",\n               \"srv_rerror_rate\", \"same_srv_rate\", \"diff_srv_rate\", \"srv_diff_host_rate\", \"dst_host_count\",",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "generateModel",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def generateModel():\n    text.delete('1.0', END)\n    global X, Y, X_train, X_test, y_train, y_test\n    global balance_data\n    balance_data = pd.read_csv(\"clean.txt\")\n    X, Y, X_train, X_test, y_train, y_test = splitdataset(balance_data)\n    text.insert(END, \"Train & Test Model Generated\\n\\n\")\n    text.insert(END, \"Total Dataset Size : \" + str(len(balance_data)) + \"\\n\")\n    text.insert(END, \"Split Training Size : \" + str(len(X_train)) + \"\\n\")\n    text.insert(END, \"Split Test Size : \" + str(len(X_test)) + \"\\n\")",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "prediction",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def prediction(X_test, cls):\n    y_pred = cls.predict(X_test)\n    for i in range(len(X_test)):\n        print(\"X=%s, Predicted=%s\" % (X_test[i], y_pred[i]))\n    return y_pred\n# Function to calculate accuracy\ndef cal_accuracy(y_test, y_pred, details):\n    accuracy = accuracy_score(y_test, y_pred) * 100\n    text.insert(END, details + \"\\n\\n\")\n    text.insert(END, \"Accuracy : \" + str(accuracy) + \"\\n\\n\")",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "cal_accuracy",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def cal_accuracy(y_test, y_pred, details):\n    accuracy = accuracy_score(y_test, y_pred) * 100\n    text.insert(END, details + \"\\n\\n\")\n    text.insert(END, \"Accuracy : \" + str(accuracy) + \"\\n\\n\")\n    return accuracy\ndef runSVM():\n    text.delete('1.0', END)\n    global svm_acc\n    global classifier\n    global X, Y, X_train, X_test, y_train, y_test",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runSVM",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def runSVM():\n    text.delete('1.0', END)\n    global svm_acc\n    global classifier\n    global X, Y, X_train, X_test, y_train, y_test\n    total = X_train.shape[1];\n    text.insert(END, \"Total Features : \" + str(total) + \"\\n\")\n    text.insert(END, \"Features set reduce after applying features selection concept : \" + str(\n        (total - X_train.shape[1])) + \"\\n\\n\")\n    cls = svm.SVC(kernel='rbf', class_weight='balanced', probability=True)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runDT",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def runDT():\n    text.delete('1.0', END)\n    global DT_acc\n    global classifier\n    global X, Y, X_train, X_test, y_train, y_test\n    total = X_train.shape[1];\n    text.insert(END, \"Total Features : \" + str(total) + \"\\n\")\n    text.insert(END, \"Features set reduce after applying features selection concept : \" + str(\n        (total - X_train.shape[1])) + \"\\n\\n\")\n    DT = DecisionTreeClassifier()",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runRFT",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def runRFT():\n    text.delete('1.0', END)\n    global RFT_acc\n    global classifier\n    global X, Y, X_train, X_test, y_train, y_test\n    total = X_train.shape[1];\n    text.insert(END, \"Total Features : \" + str(total) + \"\\n\")\n    text.insert(END, \"Features set reduce after applying features selection concept : \" + str(\n        (total - X_train.shape[1])) + \"\\n\\n\")\n    RFT = RandomForestClassifier(n_estimators=10, criterion=\"entropy\")",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runLR",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def runLR():\n    text.delete('1.0', END)\n    global LR_acc\n    global classifier\n    global X, Y, X_train, X_test, y_train, y_test\n    total = X_train.shape[1];\n    text.insert(END, \"Total Features : \" + str(total) + \"\\n\")\n    text.insert(END, \"Features set reduce after applying features selection concept : \" + str(\n        (total - X_train.shape[1])) + \"\\n\\n\")\n    LR = LogisticRegression(random_state=0)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "detectAttack",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def detectAttack():\n    text.delete('1.0', END)\n    global X, Y, X_train, X_test, y_train, y_test\n    filename = filedialog.askopenfilename(initialdir=\"NSL-KDD-Dataset\")\n    test = pd.read_csv(filename)\n    text.insert(END, filename + \" test file loaded\\n\");\n    y_pred = classifier.predict(test)\n    print(y_pred)\n    for i in range(len(test)):\n        if str(y_pred[i]) == '1.0':",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "graph",
+        "kind": 2,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "def graph():\n    height = [svm_acc, LR_acc, DT_acc, RFT_acc]\n    bars = ('SVM Accuracy', 'LR Accuracy', 'DT Accuracy', 'RFT Accuracy')\n    y_pos = np.arange(len(bars))\n    plt.bar(y_pos, height)\n    plt.xticks(y_pos, bars)\n    plt.show()\nfont = ('times', 16, 'bold')\ntitle = Label(main,\n              text='FMDADM: A Multi-Layer DDoS Attack Detection and Mitigation Framework Using Machine Learning for Stateful SDN-Based IoT Networks')",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "main = tkinter.Tk()\nmain.title(\"FMDADM: A Multi-Layer DDoS Attack Detection and Mitigation Framework Using Machine Learning for Stateful SDN-Based IoT Networks\")\nmain.geometry(\"1300x1200\")\nglobal filename\nglobal labels\nglobal columns\nglobal balance_data\nglobal data\nglobal X, Y, X_train, X_test, y_train, y_test\nglobal svm_acc, classifier, LR_acc, DT_acc, RFT_acc",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "font",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "font = ('times', 16, 'bold')\ntitle = Label(main,\n              text='FMDADM: A Multi-Layer DDoS Attack Detection and Mitigation Framework Using Machine Learning for Stateful SDN-Based IoT Networks')\ntitle.config(bg='PaleGreen2', fg='Khaki4')\ntitle.config(font=font)\ntitle.config(height=3, width=120)\ntitle.place(x=0, y=5)\nfont1 = ('times', 14, 'bold')\nupload = Button(main, text=\"Upload Dataset\", command=upload)\nupload.place(x=700, y=100)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "title",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "title = Label(main,\n              text='FMDADM: A Multi-Layer DDoS Attack Detection and Mitigation Framework Using Machine Learning for Stateful SDN-Based IoT Networks')\ntitle.config(bg='PaleGreen2', fg='Khaki4')\ntitle.config(font=font)\ntitle.config(height=3, width=120)\ntitle.place(x=0, y=5)\nfont1 = ('times', 14, 'bold')\nupload = Button(main, text=\"Upload Dataset\", command=upload)\nupload.place(x=700, y=100)\nupload.config(font=font1)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "font1",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "font1 = ('times', 14, 'bold')\nupload = Button(main, text=\"Upload Dataset\", command=upload)\nupload.place(x=700, y=100)\nupload.config(font=font1)\npathlabel = Label(main)\npathlabel.config(bg='DarkOrange1', fg='white')\npathlabel.config(font=font1)\npathlabel.place(x=700, y=150)\npreprocess = Button(main, text=\"Preprocess Dataset\", command=preprocess)\npreprocess.place(x=700, y=200)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "upload",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "upload = Button(main, text=\"Upload Dataset\", command=upload)\nupload.place(x=700, y=100)\nupload.config(font=font1)\npathlabel = Label(main)\npathlabel.config(bg='DarkOrange1', fg='white')\npathlabel.config(font=font1)\npathlabel.place(x=700, y=150)\npreprocess = Button(main, text=\"Preprocess Dataset\", command=preprocess)\npreprocess.place(x=700, y=200)\npreprocess.config(font=font1)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "pathlabel",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "pathlabel = Label(main)\npathlabel.config(bg='DarkOrange1', fg='white')\npathlabel.config(font=font1)\npathlabel.place(x=700, y=150)\npreprocess = Button(main, text=\"Preprocess Dataset\", command=preprocess)\npreprocess.place(x=700, y=200)\npreprocess.config(font=font1)\nmodel = Button(main, text=\"Generate Training Model\", command=generateModel)\nmodel.place(x=700, y=250)\nmodel.config(font=font1)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "preprocess = Button(main, text=\"Preprocess Dataset\", command=preprocess)\npreprocess.place(x=700, y=200)\npreprocess.config(font=font1)\nmodel = Button(main, text=\"Generate Training Model\", command=generateModel)\nmodel.place(x=700, y=250)\nmodel.config(font=font1)\nrunsvm = Button(main, text=\"Run SVM Algorithm\", command=runSVM)\nrunsvm.place(x=700, y=300)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run LR Algorithm\", command=runLR)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "model = Button(main, text=\"Generate Training Model\", command=generateModel)\nmodel.place(x=700, y=250)\nmodel.config(font=font1)\nrunsvm = Button(main, text=\"Run SVM Algorithm\", command=runSVM)\nrunsvm.place(x=700, y=300)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run LR Algorithm\", command=runLR)\nrunsvm.place(x=700, y=400)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run DT Algorithm\", command=runDT)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runsvm",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "runsvm = Button(main, text=\"Run SVM Algorithm\", command=runSVM)\nrunsvm.place(x=700, y=300)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run LR Algorithm\", command=runLR)\nrunsvm.place(x=700, y=400)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run DT Algorithm\", command=runDT)\nrunsvm.place(x=700, y=450)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run RFT Algorithm\", command=runRFT)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runsvm",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "runsvm = Button(main, text=\"Run LR Algorithm\", command=runLR)\nrunsvm.place(x=700, y=400)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run DT Algorithm\", command=runDT)\nrunsvm.place(x=700, y=450)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run RFT Algorithm\", command=runRFT)\nrunsvm.place(x=700, y=500)\nrunsvm.config(font=font1)\nattackButton = Button(main, text=\"Upload Test Data & Detect Attack\", command=detectAttack)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runsvm",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "runsvm = Button(main, text=\"Run DT Algorithm\", command=runDT)\nrunsvm.place(x=700, y=450)\nrunsvm.config(font=font1)\nrunsvm = Button(main, text=\"Run RFT Algorithm\", command=runRFT)\nrunsvm.place(x=700, y=500)\nrunsvm.config(font=font1)\nattackButton = Button(main, text=\"Upload Test Data & Detect Attack\", command=detectAttack)\nattackButton.place(x=700, y=550)\nattackButton.config(font=font1)\ngraphButton = Button(main, text=\"Accuracy Graph\", command=graph)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "runsvm",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "runsvm = Button(main, text=\"Run RFT Algorithm\", command=runRFT)\nrunsvm.place(x=700, y=500)\nrunsvm.config(font=font1)\nattackButton = Button(main, text=\"Upload Test Data & Detect Attack\", command=detectAttack)\nattackButton.place(x=700, y=550)\nattackButton.config(font=font1)\ngraphButton = Button(main, text=\"Accuracy Graph\", command=graph)\ngraphButton.place(x=700, y=600)\ngraphButton.config(font=font1)\nfont1 = ('times', 12, 'bold')",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "attackButton",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "attackButton = Button(main, text=\"Upload Test Data & Detect Attack\", command=detectAttack)\nattackButton.place(x=700, y=550)\nattackButton.config(font=font1)\ngraphButton = Button(main, text=\"Accuracy Graph\", command=graph)\ngraphButton.place(x=700, y=600)\ngraphButton.config(font=font1)\nfont1 = ('times', 12, 'bold')\ntext = Text(main, height=30, width=80)\nscroll = Scrollbar(text)\ntext.configure(yscrollcommand=scroll.set)",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "graphButton",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "graphButton = Button(main, text=\"Accuracy Graph\", command=graph)\ngraphButton.place(x=700, y=600)\ngraphButton.config(font=font1)\nfont1 = ('times', 12, 'bold')\ntext = Text(main, height=30, width=80)\nscroll = Scrollbar(text)\ntext.configure(yscrollcommand=scroll.set)\ntext.place(x=10, y=100)\ntext.config(font=font1)\nmain.config(bg='PeachPuff2')",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "font1",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "font1 = ('times', 12, 'bold')\ntext = Text(main, height=30, width=80)\nscroll = Scrollbar(text)\ntext.configure(yscrollcommand=scroll.set)\ntext.place(x=10, y=100)\ntext.config(font=font1)\nmain.config(bg='PeachPuff2')\nmain.mainloop()",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "text",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "text = Text(main, height=30, width=80)\nscroll = Scrollbar(text)\ntext.configure(yscrollcommand=scroll.set)\ntext.place(x=10, y=100)\ntext.config(font=font1)\nmain.config(bg='PeachPuff2')\nmain.mainloop()",
+        "detail": "IDS",
+        "documentation": {}
+    },
+    {
+        "label": "scroll",
+        "kind": 5,
+        "importPath": "IDS",
+        "description": "IDS",
+        "peekOfCode": "scroll = Scrollbar(text)\ntext.configure(yscrollcommand=scroll.set)\ntext.place(x=10, y=100)\ntext.config(font=font1)\nmain.config(bg='PeachPuff2')\nmain.mainloop()",
+        "detail": "IDS",
+        "documentation": {}
+    }
+]
